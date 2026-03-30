@@ -465,3 +465,4 @@ Para problemas o preguntas:
 ---
 
 **⚠️ DISCLAIMER**: Este bot es para fines educativos y de investigación. El trading en mercados de predicción conlleva riesgos significativos. Los resultados del backtest no garantizan resultados futuros. Nunca inviertas más de lo que puedes permitirte perder.
+"# polymarket-sniper" 
